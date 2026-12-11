@@ -3,7 +3,7 @@ import { Download } from "lucide-react";
 export const AnimatedBorderButton = ({ children }) => {
     return (
         <a
-            href="/YenniShashank_Resume_SD.pdf"
+            href="/Yenni_Shashank_Resume.pdf"
             download="Yenni_Shashank_Resume.pdf"
             className="relative inline-flex items-center justify-center bg-transparent border border-border 
                 text-foreground hover:border-primary/50 transition-all 
